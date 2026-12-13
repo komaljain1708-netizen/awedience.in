@@ -1,0 +1,40 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+:root { --bg: #101010; --panel: #1b1b1b; --muted: #9c9c9c; --white: #f7f7f7; }
+.mood-suggestions-page { display: block; height: auto; min-height: 100vh; margin: 0; overflow-x: hidden; overflow-y: auto; background: #080808; color: var(--white); font-family: 'Poppins', sans-serif; font-size: 14px; }
+.suggestion-shell { position: relative; width: 100%; max-width: 440px; min-height: 100vh; margin: 0 auto; padding: 0 16px 90px; overflow: visible; background: var(--bg); }
+.suggestion-header { padding: 25px 2px 0; }
+.back-link { color: #d1d1d1; text-decoration: none; font-size: 14px; }
+.back-link span { font-size: 21px; margin-right: 5px; vertical-align: -1px; }
+.smart-label { margin: 19px 7px 0; color: #989898; font-size: 10px; letter-spacing: 3px; }
+.smart-label span { color: #7b78ff; font-size: 12px; }
+.discovery-art { width: 180px; height: 185px; margin: 122px auto 0; display: grid; place-items: center; overflow: hidden; }
+.discovery-art img { width: 100%; height: 100%; object-fit: cover; mix-blend-mode: screen; }
+.landing-title { margin: 5px 0 23px; text-align: center; font-size: 32px; line-height: 1.12; letter-spacing: 0; }
+.landing-actions { display: grid; grid-template-columns: 1fr 1fr; gap: 26px; }
+.choice-card, .random-card { border: 1px solid #303030; border-radius: 17px; background: linear-gradient(145deg, #1b1b1b, #121212); color: var(--white); text-decoration: none; }
+.choice-card { min-height: 174px; padding: 22px 20px; position: relative; }
+.choice-card small { display: block; color: #888; font-size: 11px; letter-spacing: .4px; }
+.choice-card strong { display: block; margin-top: 5px; font-size: 20px; }
+.choice-card span, .random-card b { position: absolute; right: 19px; bottom: 19px; display: grid; width: 44px; height: 44px; place-items: center; border-radius: 14px; background: #242424; font-size: 30px; font-weight: 400; }
+.random-card { display: flex; justify-content: space-between; align-items: center; min-height: 91px; margin-top: 9px; padding: 0 17px; position: relative; }
+.random-card strong, .random-card small { display: block; }
+.random-card small { color: #888; font-size: 12px; line-height: 1.2; }
+.random-card b { position: static; }
+.bottom-nav { position: fixed; right: auto; bottom: 0; left: 50%; z-index: 10; display: flex; width: min(100%, 440px); justify-content: space-around; padding: 13px 8px 14px; transform: translateX(-50%); border-top: 1px solid #2b2b2b; background: #111; }
+.bottom-nav a { display: grid; gap: 2px; color: #f5f5f5; font-size: 10px; line-height: 1.1; text-align: center; text-decoration: none; }
+.bottom-nav span { font-size: 17px; }
+.selection-shell { padding-bottom: 80px; }
+.selection-prompt { margin: 22px 6px; font-size: 16px; }
+.mood-grid, .genre-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+.mood-card { min-height: 119px; padding: 15px 16px; position: relative; overflow: hidden; border: 0; border-radius: 15px; background: #1c1c1c; color: #fff; text-align: left; text-decoration: none; }
+.mood-card:before { content: ''; position: absolute; inset: 0 auto 0 0; width: 4px; background: #777; }
+.mood-card strong, .mood-card small { display: block; position: relative; }
+.mood-card strong { font-size: 16px; line-height: 1.25; }
+.mood-card small { margin-top: 7px; color: #999; font-size: 13px; line-height: 1.25; }
+.mood-card.yellow:before { background: #f7b500; }.mood-card.pink:before { background: #f05c9f; }.mood-card.white:before { background: #d7d7d7; }.mood-card.red:before { background: #f04444; }.mood-card.blue:before { background: #3c9ee8; }.mood-card.orange:before { background: #ef871c; }.mood-card.teal:before { background: #23c4a9; }.mood-card.purple:before { background: #a35bd1; }
+.genre-grid { gap: 20px 22px; }.genre-grid a { color: #fff; text-align: center; text-decoration: none; }.genre-grid img { display: block; width: 100%; aspect-ratio: 1.45; object-fit: cover; border-radius: 16px; }.genre-grid strong { display: block; margin-top: 10px; font-size: 16px; }
+.result-page { display: block; height: auto; min-height: 100vh; overflow-x: hidden; overflow-y: auto; }
+.result-shell { min-height: 100vh; height: auto; overflow: visible; padding-bottom: 24px; }.result-title { margin: 18px 0 1px; font-size: 28px; }.result-subtitle { margin: 0 0 16px; color: #888; font-size: 16px; }.featured-movie { position: relative; overflow: hidden; border-radius: 16px; background: linear-gradient(#061c38 43%, #064c9d); }.featured-movie > img { width: 100%; height: 462px; object-fit: cover; object-position: top; }.result-count { position: absolute; top: 9px; right: 9px; z-index: 1; padding: 5px 11px; border-radius: 16px; background: #05366e; font-size: 12px; }.featured-details { padding: 0 24px 24px; }.featured-details h2 { margin: 3px 0 14px; font-size: 25px; text-decoration: underline; }.featured-details p { color: #aeb9c7; font-size: 14px; line-height: 1.65; }.movie-meta { margin-bottom: 12px; }.result-buttons { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 20px; }.result-buttons button, .refresh-button { min-height: 48px; border: 0; border-radius: 14px; font: inherit; }.result-buttons button:first-child { background: #292929; color: #777; }.result-buttons button:last-child, .refresh-button { background: #fff; color: #111; }
+.result-panel { margin-top: 16px; padding: 0 20px; border-radius: 16px; background: #1b1b1b; }.result-panel summary { padding: 22px 0; cursor: pointer; list-style: none; }.result-panel summary::-webkit-details-marker { display: none; }.result-panel summary span { float: right; }.chips { display: flex; flex-wrap: wrap; gap: 8px; padding-bottom: 19px; }.chips button { padding: 8px 15px; border: 0; border-radius: 14px; background: #292929; color: #fff; font: inherit; font-size: 13px; }.chips button.selected { background: #fff; color: #111; }.advanced-options label { display: block; margin: 0 0 8px; color: #aaa; font-size: 13px; }.advanced-options .chips { padding-bottom: 16px; }.refresh-button { width: 100%; margin-top: 16px; }.refresh-button span { margin-right: 12px; font-size: 20px; }
+@media (min-width: 441px) { .suggestion-shell { border-radius: 8px; } }
+@media (max-width: 360px) { .landing-title { font-size: 24px; }.landing-actions { gap: 12px; }.choice-card { padding: 18px 14px; }.mood-grid { gap: 12px; }.mood-card { padding: 13px 12px; }.mood-card strong { font-size: 14px; } }

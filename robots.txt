@@ -1,0 +1,6 @@
+X-Robots-Tag: noindex
+User-agent: *
+Disallow: /src/Awedience_Privacy_Policy.pdf
+
+# Sitemap location
+Sitemap: https://awedience.in/sitemap.xml

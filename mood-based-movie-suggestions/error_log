@@ -1,0 +1,26 @@
+[13-Dec-2026 21:10:59 Asia/Kolkata] PHP Fatal error:  Uncaught Error: Call to undefined function getWatchProviders() in /home/bharatso/public_html/awedience.in/mood-based-movie-suggestions/index.php:82
+Stack trace:
+#0 {main}
+  thrown in /home/bharatso/public_html/awedience.in/mood-based-movie-suggestions/index.php on line 82
+[13-Dec-2026 21:11:03 Asia/Kolkata] PHP Fatal error:  Uncaught Error: Call to undefined function getWatchProviders() in /home/bharatso/public_html/awedience.in/mood-based-movie-suggestions/index.php:82
+Stack trace:
+#0 {main}
+  thrown in /home/bharatso/public_html/awedience.in/mood-based-movie-suggestions/index.php on line 82
+[13-Dec-2026 21:11:04 Asia/Kolkata] PHP Fatal error:  Uncaught Error: Call to undefined function getWatchProviders() in /home/bharatso/public_html/awedience.in/mood-based-movie-suggestions/index.php:82
+Stack trace:
+#0 {main}
+  thrown in /home/bharatso/public_html/awedience.in/mood-based-movie-suggestions/index.php on line 82
+[13-Dec-2026 21:23:36 Asia/Kolkata] PHP Fatal error:  Uncaught Error: Call to undefined function getWatchProviders() in /home/bharatso/public_html/awedience.in/mood-based-movie-suggestions/index.php:82
+Stack trace:
+#0 {main}
+  thrown in /home/bharatso/public_html/awedience.in/mood-based-movie-suggestions/index.php on line 82
+[13-Dec-2026 21:23:37 Asia/Kolkata] PHP Fatal error:  Uncaught Error: Call to undefined function getWatchProviders() in /home/bharatso/public_html/awedience.in/mood-based-movie-suggestions/index.php:82
+Stack trace:
+#0 {main}
+  thrown in /home/bharatso/public_html/awedience.in/mood-based-movie-suggestions/index.php on line 82
+[13-Dec-2026 21:23:39 Asia/Kolkata] PHP Fatal error:  Uncaught Error: Call to undefined function getWatchProviders() in /home/bharatso/public_html/awedience.in/mood-based-movie-suggestions/index.php:82
+Stack trace:
+#0 {main}
+  thrown in /home/bharatso/public_html/awedience.in/mood-based-movie-suggestions/index.php on line 82
+[13-Dec-2026 21:25:13 Asia/Kolkata] PHP Warning:  Invalid argument supplied for foreach() in /home/bharatso/public_html/awedience.in/mood-based-movie-suggestions/index.php on line 204
+[13-Dec-2026 21:25:14 Asia/Kolkata] PHP Warning:  Invalid argument supplied for foreach() in /home/bharatso/public_html/awedience.in/mood-based-movie-suggestions/index.php on line 204

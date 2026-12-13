@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!-- Meta Information -->
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="" />
+    <meta name="author" content="Mark Otto, Jacob Thornton, and Bootstrap contributors" />
+    <meta name="generator" content="Hugo 0.84.0" />
+    <title>Welcome to Awedience</title>
+
+    <!-- Stylesheets -->
+    <link href="src/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="src/css/style.css" rel="stylesheet" />
+    <style>
+        #WatchHistory select {
+            background: #111111;
+            border-radius: 8px !important;
+            border: 1px solid #231f20 !important;
+            padding: 10px 15px;
+            margin-bottom: 20px;
+            width: 100%;
+            font-size: 14px;
+            color: #fff;
+        }
+
+        #WatchHistory .history-filter-label {
+            display: inline-flex;
+            align-items: center;
+            height: 40px;
+            margin-bottom: 20px !important;
+        }
+    </style>
+</head>
+
+<body>
+    <main class="container">
+        <!-- Header Section -->
+        <header class="py-2 my-2 border-bottom radius_8 bg_white">
+            <div class="container-xxl flex-wrap flex-md-nowrap d-flex">
+                <!-- Logo -->
+                <a href="#" class="navbar-brand p-0 me-auto" id="dropdownNavLink" aria-expanded="false">
+                    <img src="src/images/logo.svg" alt="Logo" height="24" />
+                </a>
+
+                <!-- Login and Sign Up Buttons -->
+                <div class="d-flex align-items-center">
+                    <div class="d-flex">
+                        <a href="#" class="d-block link-dark text-decoration-none py-2 mr-2" data-bs-toggle="modal"
+                            data-bs-target="#exampleModal">Login</a>&nbsp;&nbsp;
+                        <button type="button" class="btn bg_black">Sign Up</button>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <div class="container-xxl position-relative w-93vh mt-5 pt-5" id="WatchHistory">
+            <div class="row">
+                <div class="col-12 text-white d-flex pb-3">
+                    <a href="index.html" class="p-2"><img src="src/images/back.png" /></a>
+                    <h4 class="m-0 mt-2">&nbsp;&nbsp;Watch History</h4>
+                </div>
+              
+
+                <div class="d-flex flex-wrap align-items-center gap-2 mb-3" aria-label="Filter watch history">
+                    <label class="history-filter-label text-white mb-0" for="history-year">Year</label>
+                    <select class="form-select w-auto" id="history-year">
+                        <option value="">Select year</option>
+                        <option value="2025">2025</option>
+                    </select>
+                    <span id="history-month-control" hidden>
+                        <label class="history-filter-label text-white mb-0" for="history-month">Month</label>
+                        <select class="form-select w-auto d-inline-block" id="history-month">
+                            <option value="all">All months</option>
+                        </select>
+                    </span>
+                </div>
+
+                <ul class="nav nav-pills mb-3 col-5" id="pills-tab" role="tablist">
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link active" id="pills-home-tab" data-bs-toggle="pill"
+                            data-bs-target="#pills-home" type="button" role="tab" aria-controls="pills-home"
+                            aria-selected="true">
+                            Movies
+                        </button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link" id="pills-profile-tab" data-bs-toggle="pill"
+                            data-bs-target="#pills-profile" type="button" role="tab" aria-controls="pills-profile"
+                            aria-selected="false">
+                            Series
+                        </button>
+                    </li>
+                </ul>
+                <div class="tab-content" id="pills-tabContent">
+                    <div class="tab-pane fade show active" id="pills-home" role="tabpanel"
+                        aria-labelledby="pills-home-tab">
+                        <div class="history-group" data-year="2025" data-month="December">
+                            <h4 class="m-0 mt-2 text-white">December</h4>
+                            <div class="row">
+                            <!-- section start for looping -->
+                            <div class="col-4 position-relative p-2">
+
+                                <img src="src/images/movie1.jpg" class="w-100" />
+
+                            </div>
+
+                            <div class="col-4 position-relative p-2">
+
+                                <img src="src/images/movie2.jpg" class="w-100" />
+
+                            </div>
+
+                            <div class="col-4 position-relative p-2">
+
+                                <img src="src/images/movie3.jpg" class="w-100" />
+
+                            </div>
+                            </div>
+                        </div>
+                        <div class="history-group" data-year="2025" data-month="November">
+                            <h4 class="m-0 mt-2 text-white">November</h4>
+                            <div class="row">
+                            <div class="col-4 position-relative p-2">
+
+                                <img src="src/images/movie4.jpg" class="w-100" />
+
+                            </div>
+
+                            <div class="col-4 position-relative p-2">
+
+                                <img src="src/images/movie5.jpg" class="w-100" />
+
+                            </div>
+
+                            <div class="col-4 position-relative p-2">
+
+                                <img src="src/images/movie6.jpg" class="w-100" />
+
+                                </span>
+                            </div>
+
+                            <div class="col-4 position-relative p-2">
+
+                                <img src="src/images/movie7.jpg" class="w-100" />
+
+                                </span>
+                            </div>
+
+                            <div class="col-4 position-relative p-2">
+
+                                <img src="src/images/movie3.jpg" class="w-100" />
+
+                                </span>
+                            </div>
+
+                            <div class="col-4 position-relative p-2">
+
+                                <img src="src/images/movie2.jpg" class="w-100" />
+
+                                </span>
+                            </div>
+                            <!-- section End for looping -->
+                            </div>
+                        </div>
+                    </div>
+                    <div class="tab-pane fade" id="pills-profile" role="tabpanel" aria-labelledby="pills-profile-tab">
+                        <div class="history-group" data-year="2025" data-month="December">
+                            <h4 class="m-0 mt-2 text-white">December</h4>
+                            <div class="row">
+                            <!-- section start for looping -->
+                            <div class="col-4 position-relative p-2">
+
+                                <img src="src/images/movie1.jpg" class="w-100" />
+
+                            </div>
+
+                            <div class="col-4 position-relative p-2">
+
+                                <img src="src/images/movie2.jpg" class="w-100" />
+
+                            </div>
+
+                            <div class="col-4 position-relative p-2">
+
+                                <img src="src/images/movie3.jpg" class="w-100" />
+
+                            </div>
+                            </div>
+                        </div>
+                        <div class="history-group" data-year="2025" data-month="November">
+                            <h4 class="m-0 mt-2 text-white">November</h4>
+                            <div class="row">
+                            <div class="col-4 position-relative p-2">
+
+                                <img src="src/images/movie4.jpg" class="w-100" />
+
+                            </div>
+
+                            <div class="col-4 position-relative p-2">
+
+                                <img src="src/images/movie5.jpg" class="w-100" />
+
+                            </div>
+
+                            <div class="col-4 position-relative p-2">
+
+                                <img src="src/images/movie6.jpg" class="w-100" />
+
+                                </span>
+                            </div>
+
+                            <div class="col-4 position-relative p-2">
+
+                                <img src="src/images/movie7.jpg" class="w-100" />
+
+                                </span>
+                            </div>
+
+                            <div class="col-4 position-relative p-2">
+
+                                <img src="src/images/movie3.jpg" class="w-100" />
+
+                                </span>
+                            </div>
+
+                            <div class="col-4 position-relative p-2">
+
+                                <img src="src/images/movie2.jpg" class="w-100" />
+
+                                </span>
+                            </div>
+                            <!-- section End for looping -->
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </main>
+      <script src="src/js/jquery.min.js"></script>
+
+    <script src="src/js/bootstrap.min.js"></script>
+    <script>
+        (function () {
+            const yearSelect = document.getElementById('history-year');
+            const monthSelect = document.getElementById('history-month');
+            const monthControl = document.getElementById('history-month-control');
+            const groups = Array.from(document.querySelectorAll('#WatchHistory .history-group'));
+            const months = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+
+            function updateMonths() {
+                const selectedYear = yearSelect.value;
+                monthControl.hidden = !selectedYear;
+
+                if (!selectedYear) {
+                    groups.forEach(function (group) {
+                        group.hidden = false;
+                    });
+                    return;
+                }
+
+                const availableMonths = months.filter(function (month) {
+                    return groups.some(function (group) {
+                        return group.dataset.year === selectedYear && group.dataset.month === month;
+                    });
+                });
+
+                monthSelect.innerHTML = '<option value="all">All months</option>';
+                availableMonths.forEach(function (month) {
+                    monthSelect.insertAdjacentHTML('beforeend', '<option value="' + month + '">' + month + '</option>');
+                });
+                filterHistory();
+            }
+
+            function filterHistory() {
+                const selectedYear = yearSelect.value;
+                const selectedMonth = monthSelect.value;
+
+                if (!selectedYear) {
+                    return;
+                }
+
+                groups.forEach(function (group) {
+                    const matchesYear = group.dataset.year === selectedYear;
+                    const matchesMonth = selectedMonth === 'all' || group.dataset.month === selectedMonth;
+                    group.hidden = !(matchesYear && matchesMonth);
+                });
+            }
+
+            yearSelect.addEventListener('change', updateMonths);
+            monthSelect.addEventListener('change', filterHistory);
+            updateMonths();
+        }());
+    </script>
+
+</body>
+
+</html>
